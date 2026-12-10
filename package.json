@@ -1,0 +1,10 @@
+{
+  "name": "rutas-entregas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Control de rutas, entregas y cobros · MCL Logística (GitHub Pages + Apps Script + Google Sheets)",
+  "scripts": {
+    "test": "node --test tests/backend.test.js",
+    "dev": "node tests/servidor-dev.js 8787"
+  }
+}
